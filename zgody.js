@@ -1,6 +1,6 @@
 /* Statystyki i reklamy ładują się dopiero po zgodzie. Identyfikatory wpisz poniżej. */
 (function(){
-  var CFG={ga:'', pixel:''}; // np. ga:'G-XXXXXXX', pixel:'1234567890'
+  var CFG={ga:'G-JPSRRG1FV5', pixel:''}; // np. ga:'G-XXXXXXX', pixel:'1234567890'
   if(!CFG.ga&&!CFG.pixel)return;
   var KEY='zgody-v1';
   function get(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
@@ -21,7 +21,7 @@
     var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
     var c=get()||{stat:false,mkt:false};
     var d=document.createElement('div');d.id='zg';d.setAttribute('role','dialog');d.setAttribute('aria-label','Zgody na pliki cookies');
-    d.innerHTML='<p>Używam plików cookies, żeby wiedzieć, które treści są dla Ciebie przydatne'+(CFG.pixel?', i żeby lepiej dopasować reklamy':'')+'. Szczegóły w <a href="/polityka-prywatnosci">polityce prywatności</a>.</p>'+
+    d.innerHTML='<p>Używam plików cookies, żeby wiedzieć, które treści są dla Ciebie przydatne'+(CFG.pixel?', ':'')+'. Szczegóły w <a href="/polityka-prywatnosci">polityce prywatności</a>.</p>'+
       '<div class="opt">'+(CFG.ga?'<label><input type="checkbox" id="zg-s"'+(c.stat?' checked':'')+'> Statystyki (Google Analytics)</label>':'')+(CFG.pixel?'<label><input type="checkbox" id="zg-m"'+(c.mkt?' checked':'')+'> Marketing (Meta Pixel)</label>':'')+'</div>'+
       '<div class="b"><button class="y" data-a="all">Akceptuję</button><button class="n" data-a="none">Tylko niezbędne</button><button class="n" data-a="more">Ustawienia</button></div>';
     document.body.appendChild(d);
