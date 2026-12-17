@@ -1,6 +1,6 @@
 /* Statystyki i reklamy ładują się dopiero po zgodzie. Identyfikatory wpisz poniżej. */
 (function(){
-  var CFG={ga:'G-JPSRRG1FV5', pixel:''}; // np. ga:'G-XXXXXXX', pixel:'1234567890'
+  var CFG={ga:'G-JPSRRG1FV5', pixel:'1523226852693912'}; // np. ga:'G-XXXXXXX', pixel:'1234567890'
   if(!CFG.ga&&!CFG.pixel)return;
   var KEY='zgody-v1';
   function get(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
