@@ -4,9 +4,20 @@ export default async function handler(req,res){
   if(d.firma)return res.status(200).json({ok:true});
   const email=String(d.email||'').trim(), imie=String(d.imie||'').slice(0,200), w=String(d.wiadomosc||'').slice(0,5000);
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)||!d.zgoda)return res.status(400).json({ok:false});
+  const nl=d.rodzaj==='newsletter';
+
+  // Newsletter: zapis prosto do MailerLite (jeśli jest klucz)
+  if(nl&&process.env.MAILERLITE_API_KEY){
+    const body={email,fields:{name:imie},status:process.env.MAILERLITE_STATUS||'unconfirmed'};
+    if(process.env.MAILERLITE_GROUP_ID)body.groups=[process.env.MAILERLITE_GROUP_ID];
+    const r=await fetch('https://connect.mailerlite.com/api/subscribers',{method:'POST',
+      headers:{Authorization:'Bearer '+process.env.MAILERLITE_API_KEY,'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify(body)});
+    return res.status(r.ok?200:502).json({ok:r.ok});
+  }
+
   const key=process.env.RESEND_API_KEY, to=process.env.MAIL_TO, from=process.env.MAIL_FROM;
   if(!key||!to||!from)return res.status(503).json({ok:false});
-  const nl=d.rodzaj==='newsletter';
   const r=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},
     body:JSON.stringify({from,to:[to],reply_to:email,
       subject:nl?`Zapis na newsletter: ${email}`:`Wiadomość ze strony od ${imie||email}`,
