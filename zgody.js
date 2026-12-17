@@ -1,6 +1,6 @@
 /* Statystyki i reklamy ładują się dopiero po zgodzie. Identyfikatory wpisz poniżej. */
 (function(){
-  var CFG={ga:'G-NR9XJ99E6X', pixel:'1528393872476085'}; // np. ga:'G-XXXXXXX', pixel:'1234567890'
+  var CFG={ga:'G-M0JEM25116', pixel:'1528393872476085'}; // np. ga:'G-XXXXXXX', pixel:'1234567890'
   if(!CFG.ga&&!CFG.pixel)return;
   var KEY='zgody-v1';
   try{var q=new URLSearchParams(location.search).get('wewnetrzny');if(q==='1')localStorage.setItem('wewnetrzny','1');if(q==='0')localStorage.removeItem('wewnetrzny');}catch(e){}
