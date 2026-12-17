@@ -9,7 +9,7 @@ export default async function handler(req,res){
   // Newsletter: zapis prosto do MailerLite (jeśli jest klucz)
   if(nl&&process.env.MAILERLITE_API_KEY){
     const body={email,fields:{name:imie},status:process.env.MAILERLITE_STATUS||'unconfirmed'};
-    if(process.env.MAILERLITE_GROUP_ID)body.groups=[process.env.MAILERLITE_GROUP_ID];
+    body.groups=[process.env.MAILERLITE_GROUP_ID||'167520476721055623']; // grupa: Zapis do newslettera
     const r=await fetch('https://connect.mailerlite.com/api/subscribers',{method:'POST',
       headers:{Authorization:'Bearer '+process.env.MAILERLITE_API_KEY,'Content-Type':'application/json',Accept:'application/json'},
       body:JSON.stringify(body)});
