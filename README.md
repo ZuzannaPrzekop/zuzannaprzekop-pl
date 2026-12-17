@@ -6,3 +6,4 @@ Zmienne środowiskowe w Vercel: `RESEND_API_KEY`, `MAIL_TO`, `MAIL_FROM` (np. `S
 Bez nich formularz kontaktowy otwiera pocztę odwiedzającego (mailto).
 
 Źródło projektu: artefakt Design „Strona zuzannaprzekop.pl – kierunki wizualne”.
+start
