@@ -1,8 +1,15 @@
 /* Statystyki i reklamy ładują się dopiero po zgodzie. Identyfikatory wpisz poniżej. */
 (function(){
-  var CFG={ga:'', pixel:''}; // np. ga:'G-XXXXXXX', pixel:'1234567890'
+  var CFG={ga:'G-N9CLWRTFGS', pixel:''}; // np. ga:'G-XXXXXXX', pixel:'1234567890'
   if(!CFG.ga&&!CFG.pixel)return;
   var KEY='zgody-v1';
+  try{var q=new URLSearchParams(location.search).get('wewnetrzny');if(q==='1')localStorage.setItem('wewnetrzny','1');if(q==='0')localStorage.removeItem('wewnetrzny');}catch(e){}
+  var internal=false;try{internal=localStorage.getItem('wewnetrzny')==='1'}catch(e){}
+  var queue=[];
+  window.track=function(name,params){params=params||{};
+    if(window.gtag&&loaded.ga)gtag('event',name,params);else queue.push([name,params]);
+    if(window.fbq&&loaded.px){var map={generate_lead:'Lead',sign_up:'CompleteRegistration',umow_termin:'Schedule'};if(map[name])fbq('track',map[name]);else fbq('trackCustom',name,params);}
+  };
   function get(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
   function set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}
   var loaded={};
@@ -10,7 +17,7 @@
     if(c.stat&&CFG.ga&&!loaded.ga){loaded.ga=1;
       var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+CFG.ga;document.head.appendChild(s);
       window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
-      gtag('js',new Date());gtag('config',CFG.ga,{anonymize_ip:true});}
+      gtag('js',new Date());gtag('config',CFG.ga,internal?{traffic_type:'internal'}:{});queue.splice(0).forEach(function(e){gtag('event',e[0],e[1])});}
     if(c.mkt&&CFG.pixel&&!loaded.px){loaded.px=1;
       !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init',CFG.pixel);fbq('track','PageView');}
