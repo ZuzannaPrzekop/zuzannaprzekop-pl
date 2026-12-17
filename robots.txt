@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zuzannaprzekop.pl/sitemap.xml
