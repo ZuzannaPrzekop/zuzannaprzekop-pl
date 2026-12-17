@@ -18,7 +18,7 @@
       var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+CFG.ga;document.head.appendChild(s);
       window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
       gtag('js',new Date());gtag('config',CFG.ga,internal?{traffic_type:'internal'}:{});queue.splice(0).forEach(function(e){gtag('event',e[0],e[1])});}
-    if(c.mkt&&CFG.pixel&&!loaded.px){loaded.px=1;
+    if(c.mkt&&CFG.pixel&&!internal&&!loaded.px){loaded.px=1;
       !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
       fbq('init',CFG.pixel);fbq('track','PageView');}
   }
