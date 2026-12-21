@@ -8,7 +8,7 @@
   var queue=[];
   window.track=function(name,params){params=params||{};
     if(window.gtag&&loaded.ga)gtag('event',name,params);else queue.push([name,params]);
-    if(window.fbq&&loaded.px){var map={generate_lead:'Lead',sign_up:'CompleteRegistration',umow_termin:'Schedule'};if(map[name])fbq('track',map[name]);else fbq('trackCustom',name,params);}
+    if(window.fbq&&loaded.px&&name==='sign_up')fbq('track','CompleteRegistration'); // do Meta tylko zapis na newsletter, bez umówień i wiadomości
   };
   function get(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
   function set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}
