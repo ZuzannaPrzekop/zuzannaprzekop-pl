@@ -1,6 +1,6 @@
 (function(){
   var mail=(document.querySelector('a[href^="mailto:"]')||{}).href||'';
-  function msg(form,text,ok){var p=form.querySelector('.fmsg');if(!p){p=document.createElement('p');p.className='fmsg';p.setAttribute('role','status');p.style.cssText='margin:4px 0 0;font:600 15px/1.4 "Plus Jakarta Sans",sans-serif';form.appendChild(p)}p.style.color=ok?'#2f6b1f':'#a3123a';p.textContent=text}
+  function msg(form,text,ok){var p=form.querySelector('.fmsg');if(!p){p=document.createElement('p');p.className='fmsg';p.setAttribute('role','status');p.style.cssText='margin:4px 0 0;font:600 15px/1.4 "Inter",sans-serif';form.appendChild(p)}p.style.color=ok?'#2f6b1f':'#a3123a';p.textContent=text}
   document.querySelectorAll('form').forEach(function(form){
     var btn=form.querySelector('button');if(!btn)return;
     var ta=form.querySelector('textarea');var kind=ta?'kontakt':'newsletter';
