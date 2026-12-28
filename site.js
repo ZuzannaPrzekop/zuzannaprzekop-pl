@@ -26,6 +26,7 @@
     if(/cal\.com\/.*potrzeby-twojego-zespolu/.test(h))track('umow_termin',{typ:'warsztat_zespol',page:location.pathname});
     else if(/cal\.com\/.*konsultacja/.test(h))track('umow_termin',{typ:'konsultacja_1_1',page:location.pathname});
     else if(/payhip\.com/.test(h))track('klik_ebook',{page:location.pathname});
+    else if(/saute\.zuzannaprzekop\.pl/.test(h))track('przejscie_do_saute',{page:location.pathname});
     else if(/program\.zuzannaprzekop\.pl/.test(h))track('przejscie_do_programu',{page:location.pathname});
     else if(/^mailto:/.test(h))track('klik_email',{page:location.pathname});
     else if(/^tel:/.test(h))track('klik_telefon',{page:location.pathname});

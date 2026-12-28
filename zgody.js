@@ -20,7 +20,7 @@
       gtag('js',new Date());gtag('config',CFG.ga,internal?{traffic_type:'internal'}:{});queue.splice(0).forEach(function(e){gtag('event',e[0],e[1])});}
     if(c.mkt&&CFG.pixel&&!internal&&!loaded.px){loaded.px=1;
       !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init',CFG.pixel);fbq('track','PageView');}
+      fbq('set','autoConfig',false,CFG.pixel);fbq('init',CFG.pixel);fbq('track','PageView');}
   }
   var css='#zg{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#FFFBF5;color:#330C2F;border-radius:20px;box-shadow:0 12px 40px rgba(51,12,47,.22);padding:20px 22px;font:15px/1.5 "Inter",sans-serif}#zg p{margin:0 0 14px}#zg a{color:#330C2F}#zg .b{display:flex;flex-wrap:wrap;gap:8px}#zg button{font:700 14px "Inter",sans-serif;border:0;border-radius:999px;padding:11px 18px;cursor:pointer}#zg .y{background:#330C2F;color:#fff}#zg .n{background:transparent;color:#330C2F;box-shadow:inset 0 0 0 1.5px rgba(51,12,47,.45)}#zg label{display:flex;gap:8px;align-items:flex-start;margin:0 0 8px;font-size:14px}#zg .opt{display:none;margin:0 0 14px}#zg.more .opt{display:block}';
   function show(){
