@@ -394,15 +394,94 @@ h1,h2,h3{text-wrap:balance}p,li,figcaption{text-wrap:pretty}
 <a href="/o-mnie" style="text-decoration: none">O&nbsp;mnie</a>
 </nav>
 <a href="#kontakt" style="background: transparent; color: #2D0A2E; box-shadow: inset 0 0 0 1.5px rgba(45,10,46,.45); padding: 13px 22px; border-radius: 999px; font-weight: 800; font-size: 15px; text-decoration: none">Napisz do mnie</a>
-</header><p class="tonal" aria-hidden="true">warsztaty</p><div class="w sp-hero"><div class="txt"><p class="lbl" style="color: #7E5E73">Dla zespołów</p><h1>Chcesz dla swojego zespołu czegoś więcej niż <span class="hl">owocowe czwartki?</span></h1><p class="sp-lead">86,5% pracowników oczekuje, że firma zadba o&nbsp;ich zdrowie. Warsztat to konkretna odpowiedź na tę potrzebę, online albo u&nbsp;Was w&nbsp;biurze.</p><div class="sp-actions"><a href="https://cal.com/zuzanna-przekop-hd8gk4/potrzeby-twojego-zespolu" target="_blank" rel="noopener" class="btn b-plum">Umów rozmowę</a><a href="#warsztaty" class="btn b-line">Poznaj warsztaty</a></div></div><div class="sp-arch"><div class="ph"><img src="/img/zuzia-stol.webp" alt="Dr Zuzanna Przekop przy stole z laptopem" style="object-position: 50% 25%"></div></div></div></section>
-<section class="sec bg-plum"><div class="w">
-<div class="head" style="max-width: 760px"><p class="lbl" style="color: #CBEA4F">Dlaczego to ważne</p>
-<h2 class="h2">Pracownicy chcą dbać o&nbsp;zdrowie. Pomóżmy im robić to skuteczniej</h2></div>
-<div class="numband">
-<div><b>86,5%</b><p>pracowników uważa, że pracodawca powinien angażować się w&nbsp;promocję zdrowia.</p><small>Olearczyk i&nbsp;wsp., Front Public Health 2026</small></div>
-<div><b>2×</b><p>więcej osób oczekuje od firmy wsparcia w&nbsp;zdrowym odżywianiu, <br>niż widzi je u&nbsp;siebie w&nbsp;pracy.</p><small>Better Workplace i&nbsp;Instytut Medycyny Pracy, 2025/2026</small></div>
-<div><b>61%</b><p>kosztów zdrowotnych firm to prezenteizm, czyli praca mimo gorszej formy, <br>a&nbsp;nie zwolnienia lekarskie.</p><small>Zakrzewska K., Przegl Epidemiol 2014</small></div>
-</div></div></section>
+</header><div class="w sp-hero"><div class="txt"><p class="lbl" style="color: #7E5E73">Dla zespołów</p><h1>Chcesz dla swojego zespołu czegoś więcej niż <span class="hl">owocowe czwartki?</span></h1><p class="sp-lead">86,5% pracowników oczekuje, że firma zadba o&nbsp;ich zdrowie. Warsztat to konkretna odpowiedź na tę potrzebę, online albo u&nbsp;Was w&nbsp;biurze.</p><div class="sp-actions"><a href="https://cal.com/zuzanna-przekop-hd8gk4/potrzeby-twojego-zespolu" target="_blank" rel="noopener" class="btn b-plum">Umów rozmowę</a><a href="#warsztaty" class="btn b-line">Poznaj warsztaty</a></div></div><div class="sp-arch"><div class="ph"><img src="/img/zuzia-stol.webp" alt="Dr Zuzanna Przekop przy stole z laptopem" style="object-position: 50% 25%"></div></div></div></section>
+<style id="p-liczby">@property --n{syntax:'<integer>';inherits:false;initial-value:0}
+#liczby{--plum:#2D0A2E;--lime:#CBEA4F;--blush:#DFC3C7;--mauve:#7E5E73;--ease:cubic-bezier(.16,1,.3,1);position:relative;overflow:hidden;font-family:'Inter',sans-serif;color:#FBF8F6;background:radial-gradient(120% 80% at 85% 10%,#4A1748 0%,rgba(74,23,72,0) 55%),radial-gradient(90% 70% at 0% 100%,#3B1139 0%,rgba(59,17,57,0) 60%),var(--plum);padding:120px 0 130px}
+#liczby .zw{max-width:1280px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+#liczby .zh{max-width:760px}
+#liczby .zl{margin:0 0 18px;font-size:14px;font-weight:700;color:var(--lime)}
+#liczby h2{margin:0;font-weight:300;letter-spacing:-.025em;font-size:48px;line-height:1.08}
+#liczby .hl{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:var(--blush);letter-spacing:0}
+#liczby .zhero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:72px;align-items:end;margin-top:72px;padding-bottom:72px;border-bottom:1px solid rgba(251,248,246,.14)}
+#liczby .znum{margin:0;font-family:'Playfair Display',serif;font-weight:700;font-size:200px;line-height:.82;letter-spacing:-.04em;color:var(--lime);white-space:nowrap}
+#liczby .zcnt{counter-reset:n var(--n);animation:zs-cnt 1.8s var(--ease) both paused}
+#liczby .zcnt::after{content:counter(n)}
+#liczby .zdec{font-size:.62em;letter-spacing:-.02em}
+#liczby .zcap{margin:28px 0 0;max-width:430px;font-size:21px;line-height:1.45;font-weight:300}
+#liczby .zsrc{margin:14px 0 0;font-size:12px;color:#A98CA0}
+#liczby .zfield{display:grid;grid-template-columns:repeat(20,1fr);gap:9px}
+#liczby .zfield i{aspect-ratio:1;border-radius:50%;background:rgba(251,248,246,.13)}
+#liczby .zfield i.zon{animation:zs-dot .7s var(--ease) both paused;animation-delay:calc(var(--d) * .6)}
+#liczby .zduo{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:64px}
+#liczby .zn2{margin:0;font-family:'Playfair Display',serif;font-weight:700;font-size:104px;line-height:.9;letter-spacing:-.03em;color:var(--lime)}
+#liczby .zcap2{margin:26px 0 0;max-width:460px;font-size:18px;line-height:1.5;font-weight:300}
+#liczby .zcmp{display:flex;flex-direction:column;gap:16px;margin-top:30px}
+#liczby .zln{display:grid;grid-template-columns:170px 1fr;align-items:center;gap:16px}
+#liczby .zlb{font-size:14px;color:var(--blush)}
+#liczby .ztr{height:10px;border-radius:999px;background:rgba(251,248,246,.1);overflow:hidden}
+#liczby .zf{display:block;height:100%;border-radius:999px;transform-origin:left;animation:zs-grow 1.4s var(--ease) both paused}
+#liczby .zf.za{width:46%;background:var(--mauve);animation-delay:.6s}
+#liczby .zf.zb{width:92%;background:var(--lime);animation-delay:.9s}
+#liczby .zticks{display:grid;grid-template-columns:repeat(50,1fr);gap:4px;margin-top:30px}
+#liczby .zticks i{height:30px;border-radius:2px;background:rgba(251,248,246,.13);transform-origin:bottom}
+#liczby .zticks i.zon{animation:zs-tick .6s var(--ease) both paused;animation-delay:calc(var(--d) + .4s)}
+@media (prefers-reduced-motion:reduce){#liczby .zcnt,#liczby .zfield i.zon,#liczby .zf,#liczby .zticks i.zon{animation:none}
+#liczby .zcnt::after{content:"86"}
+#liczby .zfield i.zon,#liczby .zticks i.zon{background:var(--lime)}}
+@media (max-width:700px){#liczby{padding:76px 0 84px}
+#liczby .zw{padding:0 24px}
+#liczby h2{font-size:32px}
+#liczby .zhero{grid-template-columns:1fr;gap:36px;margin-top:44px;padding-bottom:48px}
+#liczby .znum{font-size:112px}
+#liczby .zcap{font-size:18px;margin-top:20px}
+#liczby .zfield{gap:6px}
+#liczby .zduo{grid-template-columns:1fr;gap:56px;margin-top:48px}
+#liczby .zn2{font-size:80px}
+#liczby .zln{grid-template-columns:1fr;gap:8px}
+#liczby .zticks{grid-template-columns:repeat(25,1fr);gap:4px}
+#liczby .zticks i{height:22px}}
+#liczby .zleg2{margin:18px 0 0;display:flex;align-items:center;gap:10px;font-size:14px;color:#DFC3C7}
+#liczby .zdt{width:10px;height:10px;border-radius:50%;background:#CBEA4F}
+@keyframes zs-cnt{from{--n:0}to{--n:86}}
+@keyframes zs-dot{from{background:rgba(251,248,246,.13);transform:scale(.6)}to{background:#CBEA4F;transform:scale(1)}}
+@keyframes zs-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes zs-tick{from{background:rgba(251,248,246,.13);transform:scaleY(.4)}to{background:#CBEA4F;transform:scaleY(1)}}
+#liczby.in .zcnt,#liczby.in .zfield i.zon,#liczby.in .zf,#liczby.in .zticks i.zon{animation-play-state:running}
+#liczby .hl{color:#DFC3C7!important}</style>
+<section class="z" id="liczby">
+<div class="zw">
+<header class="zh">
+<p class="zl">Dlaczego to ważne</p>
+<h2>Pracownicy chcą dbać o&nbsp;zdrowie. <span class="hl">Pomóżmy im robić to skuteczniej</span></h2>
+</header>
+<div class="zhero">
+<div class="zbig">
+<p class="znum"><span class="zcnt"></span><span class="zdec">,5%</span></p>
+<p class="zcap">pracowników uważa, że pracodawca powinien angażować się w&nbsp;promocję zdrowia.</p>
+<p class="zsrc">Olearczyk i&nbsp;wsp., Front Public Health 2026</p>
+</div>
+<div class="zfwrap"><div class="zfield" role="img" aria-label="Na 200 osób 173 oczekuje, że pracodawca zaangażuje się w promocję zdrowia"><i class="zon" style="--d:378ms"></i><i class="zon" style="--d:207ms"></i><i class="zon" style="--d:729ms"></i><i class="zon" style="--d:135ms"></i><i class="zon" style="--d:9ms"></i><i class="zon" style="--d:1008ms"></i><i class="zon" style="--d:108ms"></i><i class="zon" style="--d:801ms"></i><i class="zon" style="--d:864ms"></i><i class="" style="--d:1674ms"></i><i class="zon" style="--d:603ms"></i><i class="zon" style="--d:1476ms"></i><i class="" style="--d:1755ms"></i><i class="zon" style="--d:72ms"></i><i class="" style="--d:1701ms"></i><i class="" style="--d:1593ms"></i><i class="zon" style="--d:1305ms"></i><i class="" style="--d:1638ms"></i><i class="" style="--d:1746ms"></i><i class="zon" style="--d:1035ms"></i><i class="zon" style="--d:1170ms"></i><i class="zon" style="--d:1062ms"></i><i class="" style="--d:1665ms"></i><i class="" style="--d:1620ms"></i><i class="" style="--d:1728ms"></i><i class="zon" style="--d:189ms"></i><i class="zon" style="--d:1368ms"></i><i class="zon" style="--d:666ms"></i><i class="zon" style="--d:0ms"></i><i class="zon" style="--d:162ms"></i><i class="zon" style="--d:1413ms"></i><i class="" style="--d:1575ms"></i><i class="zon" style="--d:234ms"></i><i class="zon" style="--d:216ms"></i><i class="zon" style="--d:1458ms"></i><i class="zon" style="--d:567ms"></i><i class="zon" style="--d:1431ms"></i><i class="zon" style="--d:360ms"></i><i class="" style="--d:1782ms"></i><i class="zon" style="--d:792ms"></i><i class="zon" style="--d:936ms"></i><i class="zon" style="--d:18ms"></i><i class="zon" style="--d:396ms"></i><i class="zon" style="--d:1044ms"></i><i class="zon" style="--d:909ms"></i><i class="zon" style="--d:711ms"></i><i class="zon" style="--d:1377ms"></i><i class="zon" style="--d:351ms"></i><i class="zon" style="--d:1341ms"></i><i class="zon" style="--d:747ms"></i><i class="zon" style="--d:630ms"></i><i class="zon" style="--d:576ms"></i><i class="zon" style="--d:1278ms"></i><i class="zon" style="--d:1071ms"></i><i class="" style="--d:1683ms"></i><i class="zon" style="--d:522ms"></i><i class="zon" style="--d:1485ms"></i><i class="" style="--d:1566ms"></i><i class="zon" style="--d:873ms"></i><i class="zon" style="--d:720ms"></i><i class="zon" style="--d:837ms"></i><i class="" style="--d:1629ms"></i><i class="zon" style="--d:1179ms"></i><i class="zon" style="--d:1197ms"></i><i class="zon" style="--d:81ms"></i><i class="zon" style="--d:1080ms"></i><i class="zon" style="--d:225ms"></i><i class="zon" style="--d:117ms"></i><i class="zon" style="--d:513ms"></i><i class="zon" style="--d:405ms"></i><i class="zon" style="--d:621ms"></i><i class="zon" style="--d:972ms"></i><i class="zon" style="--d:342ms"></i><i class="zon" style="--d:963ms"></i><i class="zon" style="--d:1449ms"></i><i class="zon" style="--d:126ms"></i><i class="zon" style="--d:1206ms"></i><i class="zon" style="--d:1107ms"></i><i class="zon" style="--d:1395ms"></i><i class="zon" style="--d:495ms"></i><i class="zon" style="--d:1242ms"></i><i class="zon" style="--d:36ms"></i><i class="" style="--d:1791ms"></i><i class="zon" style="--d:414ms"></i><i class="zon" style="--d:657ms"></i><i class="zon" style="--d:999ms"></i><i class="zon" style="--d:99ms"></i><i class="zon" style="--d:1143ms"></i><i class="zon" style="--d:918ms"></i><i class="zon" style="--d:828ms"></i><i class="zon" style="--d:549ms"></i><i class="zon" style="--d:585ms"></i><i class="zon" style="--d:1215ms"></i><i class="" style="--d:1719ms"></i><i class="zon" style="--d:144ms"></i><i class="zon" style="--d:1332ms"></i><i class="zon" style="--d:1053ms"></i><i class="zon" style="--d:981ms"></i><i class="zon" style="--d:531ms"></i><i class="zon" style="--d:684ms"></i><i class="zon" style="--d:612ms"></i><i class="" style="--d:1773ms"></i><i class="zon" style="--d:45ms"></i><i class="zon" style="--d:468ms"></i><i class="zon" style="--d:945ms"></i><i class="zon" style="--d:153ms"></i><i class="zon" style="--d:738ms"></i><i class="" style="--d:1647ms"></i><i class="" style="--d:1602ms"></i><i class="zon" style="--d:1251ms"></i><i class="zon" style="--d:441ms"></i><i class="" style="--d:1656ms"></i><i class="zon" style="--d:432ms"></i><i class="zon" style="--d:270ms"></i><i class="zon" style="--d:180ms"></i><i class="zon" style="--d:243ms"></i><i class="zon" style="--d:1224ms"></i><i class="zon" style="--d:810ms"></i><i class="zon" style="--d:702ms"></i><i class="zon" style="--d:1233ms"></i><i class="zon" style="--d:54ms"></i><i class="zon" style="--d:90ms"></i><i class="zon" style="--d:990ms"></i><i class="zon" style="--d:450ms"></i><i class="zon" style="--d:756ms"></i><i class="zon" style="--d:765ms"></i><i class="zon" style="--d:1152ms"></i><i class="zon" style="--d:1269ms"></i><i class="zon" style="--d:198ms"></i><i class="" style="--d:1692ms"></i><i class="zon" style="--d:288ms"></i><i class="zon" style="--d:1026ms"></i><i class="zon" style="--d:315ms"></i><i class="zon" style="--d:891ms"></i><i class="zon" style="--d:1161ms"></i><i class="zon" style="--d:675ms"></i><i class="zon" style="--d:1260ms"></i><i class="" style="--d:1737ms"></i><i class="zon" style="--d:1422ms"></i><i class="zon" style="--d:387ms"></i><i class="zon" style="--d:1314ms"></i><i class="" style="--d:1611ms"></i><i class="zon" style="--d:1467ms"></i><i class="zon" style="--d:1386ms"></i><i class="" style="--d:1584ms"></i><i class="zon" style="--d:648ms"></i><i class="zon" style="--d:1404ms"></i><i class="zon" style="--d:1521ms"></i><i class="zon" style="--d:1359ms"></i><i class="" style="--d:1710ms"></i><i class="zon" style="--d:927ms"></i><i class="zon" style="--d:423ms"></i><i class="zon" style="--d:486ms"></i><i class="zon" style="--d:1188ms"></i><i class="zon" style="--d:1089ms"></i><i class="zon" style="--d:594ms"></i><i class="zon" style="--d:1350ms"></i><i class="zon" style="--d:63ms"></i><i class="zon" style="--d:261ms"></i><i class="zon" style="--d:1116ms"></i><i class="zon" style="--d:1548ms"></i><i class="" style="--d:1557ms"></i><i class="zon" style="--d:846ms"></i><i class="zon" style="--d:540ms"></i><i class="zon" style="--d:855ms"></i><i class="zon" style="--d:558ms"></i><i class="" style="--d:1764ms"></i><i class="zon" style="--d:954ms"></i><i class="zon" style="--d:27ms"></i><i class="zon" style="--d:459ms"></i><i class="zon" style="--d:1287ms"></i><i class="zon" style="--d:1512ms"></i><i class="zon" style="--d:774ms"></i><i class="zon" style="--d:882ms"></i><i class="zon" style="--d:1125ms"></i><i class="zon" style="--d:639ms"></i><i class="zon" style="--d:1296ms"></i><i class="zon" style="--d:1530ms"></i><i class="zon" style="--d:369ms"></i><i class="zon" style="--d:324ms"></i><i class="zon" style="--d:297ms"></i><i class="zon" style="--d:279ms"></i><i class="zon" style="--d:504ms"></i><i class="zon" style="--d:1440ms"></i><i class="zon" style="--d:819ms"></i><i class="zon" style="--d:477ms"></i><i class="zon" style="--d:1098ms"></i><i class="zon" style="--d:306ms"></i><i class="zon" style="--d:900ms"></i><i class="zon" style="--d:693ms"></i><i class="zon" style="--d:1539ms"></i><i class="zon" style="--d:1134ms"></i><i class="zon" style="--d:1323ms"></i><i class="zon" style="--d:1017ms"></i><i class="zon" style="--d:333ms"></i><i class="zon" style="--d:1494ms"></i><i class="zon" style="--d:171ms"></i><i class="zon" style="--d:1503ms"></i><i class="zon" style="--d:252ms"></i><i class="zon" style="--d:783ms"></i></div><p class="zleg2"><span class="zdt"></span>173 na 200 osób</p></div>
+</div>
+<div class="zduo">
+<div class="zst">
+<p class="zn2">2×</p>
+<div class="zcmp">
+<div class="zln"><span class="zlb">Widzą wsparcie w&nbsp;pracy</span><span class="ztr"><i class="zf za"></i></span></div>
+<div class="zln"><span class="zlb">Oczekują go od firmy</span><span class="ztr"><i class="zf zb"></i></span></div>
+</div>
+<p class="zcap2">więcej osób oczekuje od firmy wsparcia w&nbsp;zdrowym odżywianiu, niż widzi je u&nbsp;siebie w&nbsp;pracy.</p>
+<p class="zsrc">Better Workplace i&nbsp;Instytut Medycyny Pracy, 2025/2026</p>
+</div>
+<div class="zst">
+<p class="zn2">61%</p>
+<div class="zticks" role="img" aria-label="61 na 100 złotych kosztów to prezenteizm"><i class="zon" style="--d:0ms"></i><i class="zon" style="--d:14ms"></i><i class="zon" style="--d:28ms"></i><i class="zon" style="--d:42ms"></i><i class="zon" style="--d:56ms"></i><i class="zon" style="--d:70ms"></i><i class="zon" style="--d:84ms"></i><i class="zon" style="--d:98ms"></i><i class="zon" style="--d:112ms"></i><i class="zon" style="--d:126ms"></i><i class="zon" style="--d:140ms"></i><i class="zon" style="--d:154ms"></i><i class="zon" style="--d:168ms"></i><i class="zon" style="--d:182ms"></i><i class="zon" style="--d:196ms"></i><i class="zon" style="--d:210ms"></i><i class="zon" style="--d:224ms"></i><i class="zon" style="--d:238ms"></i><i class="zon" style="--d:252ms"></i><i class="zon" style="--d:266ms"></i><i class="zon" style="--d:280ms"></i><i class="zon" style="--d:294ms"></i><i class="zon" style="--d:308ms"></i><i class="zon" style="--d:322ms"></i><i class="zon" style="--d:336ms"></i><i class="zon" style="--d:350ms"></i><i class="zon" style="--d:364ms"></i><i class="zon" style="--d:378ms"></i><i class="zon" style="--d:392ms"></i><i class="zon" style="--d:406ms"></i><i class="zon" style="--d:420ms"></i><i class="zon" style="--d:434ms"></i><i class="zon" style="--d:448ms"></i><i class="zon" style="--d:462ms"></i><i class="zon" style="--d:476ms"></i><i class="zon" style="--d:490ms"></i><i class="zon" style="--d:504ms"></i><i class="zon" style="--d:518ms"></i><i class="zon" style="--d:532ms"></i><i class="zon" style="--d:546ms"></i><i class="zon" style="--d:560ms"></i><i class="zon" style="--d:574ms"></i><i class="zon" style="--d:588ms"></i><i class="zon" style="--d:602ms"></i><i class="zon" style="--d:616ms"></i><i class="zon" style="--d:630ms"></i><i class="zon" style="--d:644ms"></i><i class="zon" style="--d:658ms"></i><i class="zon" style="--d:672ms"></i><i class="zon" style="--d:686ms"></i><i class="zon" style="--d:700ms"></i><i class="zon" style="--d:714ms"></i><i class="zon" style="--d:728ms"></i><i class="zon" style="--d:742ms"></i><i class="zon" style="--d:756ms"></i><i class="zon" style="--d:770ms"></i><i class="zon" style="--d:784ms"></i><i class="zon" style="--d:798ms"></i><i class="zon" style="--d:812ms"></i><i class="zon" style="--d:826ms"></i><i class="zon" style="--d:840ms"></i><i class="" style="--d:854ms"></i><i class="" style="--d:868ms"></i><i class="" style="--d:882ms"></i><i class="" style="--d:896ms"></i><i class="" style="--d:910ms"></i><i class="" style="--d:924ms"></i><i class="" style="--d:938ms"></i><i class="" style="--d:952ms"></i><i class="" style="--d:966ms"></i><i class="" style="--d:980ms"></i><i class="" style="--d:994ms"></i><i class="" style="--d:1008ms"></i><i class="" style="--d:1022ms"></i><i class="" style="--d:1036ms"></i><i class="" style="--d:1050ms"></i><i class="" style="--d:1064ms"></i><i class="" style="--d:1078ms"></i><i class="" style="--d:1092ms"></i><i class="" style="--d:1106ms"></i><i class="" style="--d:1120ms"></i><i class="" style="--d:1134ms"></i><i class="" style="--d:1148ms"></i><i class="" style="--d:1162ms"></i><i class="" style="--d:1176ms"></i><i class="" style="--d:1190ms"></i><i class="" style="--d:1204ms"></i><i class="" style="--d:1218ms"></i><i class="" style="--d:1232ms"></i><i class="" style="--d:1246ms"></i><i class="" style="--d:1260ms"></i><i class="" style="--d:1274ms"></i><i class="" style="--d:1288ms"></i><i class="" style="--d:1302ms"></i><i class="" style="--d:1316ms"></i><i class="" style="--d:1330ms"></i><i class="" style="--d:1344ms"></i><i class="" style="--d:1358ms"></i><i class="" style="--d:1372ms"></i><i class="" style="--d:1386ms"></i></div>
+<p class="zcap2">kosztów zdrowotnych firm to prezenteizm, czyli praca mimo gorszej formy, a&nbsp;nie zwolnienia lekarskie.</p>
+<p class="zsrc">Zakrzewska K., Przegl Epidemiol 2014</p>
+</div>
+</div>
+</div>
+</section>
+<script>(function(){var s=document.getElementById('liczby');if(!s)return;if(!('IntersectionObserver' in window)){s.classList.add('in');return}var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){s.classList.add('in');o.disconnect()}},{threshold:.25});o.observe(s)})();</script>
 
 <section id="warsztaty" class="sec bg-cream"><div class="w">
 <div class="head" style="max-width: 760px"><p class="lbl" style="color: #7E5E73">Spirala dobrych zmian</p>
