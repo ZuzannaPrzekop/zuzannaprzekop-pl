@@ -14,7 +14,7 @@
       var d={rodzaj:kind,strona:location.pathname};new FormData(form).forEach(function(v,k){d[k]=v});
       btn.disabled=true;var old=btn.textContent;btn.textContent='Wysyłam…';
       fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
-      .then(function(r){if(!r.ok)throw 0;form.reset();if(window.track)track(kind==='kontakt'?'generate_lead':'sign_up',{form:kind,page:location.pathname});msg(form,kind==='kontakt'?'Dziękuję! Odpiszę najszybciej, jak dam radę.':'Dziękuję! Jesteś na liście.',true)})
+      .then(function(r){if(!r.ok)throw 0;form.reset();if(window.track)track(kind==='kontakt'?'generate_lead':'sign_up',{form:kind,page:location.pathname});msg(form,kind==='kontakt'?'Dziękuję! Odpiszę najszybciej, jak dam radę.':'Został jeden krok: kliknij link w mailu, który właśnie do Ciebie wysłałam. Nie widzisz go? Zajrzyj do spamu.',true)})
       .catch(function(){
         if(kind==='kontakt'&&mail){location.href=mail+'?subject='+encodeURIComponent('Wiadomość ze strony')+'&body='+encodeURIComponent((d.wiadomosc||'')+'\n\n'+(d.imie||''));msg(form,'Otwieram Twoją pocztę, żeby wysłać wiadomość.',true)}
         else msg(form,'Coś poszło nie tak. Spróbuj za chwilę albo napisz do mnie mailem.',false)})
